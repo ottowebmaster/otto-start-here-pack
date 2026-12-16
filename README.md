@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Otto Start Here pack: connect one account, see your last 7 days in 5 lines, make your first post" width="100%">
 </p>
 
-<h3 align="center">Connect Otto and see your last 7 days in 5 lines, in about 5 minutes.<br><sub>Built and tested on Claude. The prompts also work in ChatGPT with Otto connected.</sub></h3>
+<h3 align="center">Connect Otto and see your last 7 days in 5 lines, in about 5 minutes.<br><sub>Free: the prompts and skills are MIT licensed, and connecting Otto costs nothing.<br>Built and tested on Claude. The prompts also work in ChatGPT with Otto connected.</sub></h3>
 
 <p align="center">
   <a href="https://ottowebmaster.com/mcp"><img src="https://img.shields.io/badge/Connect%20Otto%20to%20Claude-1E9CF3?style=for-the-badge" alt="Connect Otto to Claude"></a>
@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-3-0b0b0b" alt="3 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.6-0b0b0b" alt="version 0.1.6">
+  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
 </p>
 
 ---
@@ -23,21 +23,22 @@
 - **Why it's different:** no tour and nothing to export. Otto checks what's connected, fixes what's stuck, and judges your week against **your own** usual week, not someone else's benchmark.
 - **What you get:** a connection checklist with one link per missing account, your last 7 days in 5 lines, then your first post, written from what already worked for you.
 - **Start:** [connect Otto](#1-connect-otto), then say *"set up Otto"*. No install needed for the prompts.
+- **Cost:** free. The prompts and skills are MIT licensed, and connecting Otto to Claude or ChatGPT costs nothing. The few steps that need Otto Pro are named under [Good to know](#good-to-know).
 
 ## See it
 
 Say *"set up Otto"* and you get a checklist first: what's connected, what's missing, and what's stuck halfway, each with the one thing to do.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/connection-checklist-dark.png">
-  <img src="assets/connection-checklist-light.png" alt="Otto connection checklist for a demo bike repair shop: Instagram connected, YouTube needs a fix because no channel is selected, website missing, each with a connect link and what to do">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/connection-checklist-dark.webp">
+  <img src="assets/connection-checklist-light.webp" alt="Otto connection checklist for a demo bike repair shop: Instagram connected, YouTube needs a fix because no channel is selected, website missing, each with a connect link and what to do">
 </picture>
 
 In the same reply, as soon as one account has numbers: your last 7 days in five lines, each against your own usual.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snapshot-dark.png">
-  <img src="assets/snapshot-light.png" alt="Five-line Instagram snapshot for the demo shop: 1,940 views, 1.6x the usual week of 1,210; best post 920 views, 3.0x the usual post of 310; weakest post 170 views; 1,486 followers; one thing to do this week">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snapshot-dark.webp">
+  <img src="assets/snapshot-light.webp" alt="Five-line Instagram snapshot for the demo shop: 1,940 views, 1.6x the usual week of 1,210; best post 920 views, 3.0x the usual post of 310; weakest post 170 views; 1,486 followers; one thing to do this week">
 </picture>
 
 <sub>Demo data: Sam's bike repair shop is an invented business, and every handle and number in these screens is made up. Your own run shows your accounts.</sub>
@@ -48,7 +49,7 @@ In the same reply, as soon as one account has numbers: your last 7 days in five 
 
 Add Otto to Claude (or ChatGPT) from the [Otto connect page](https://ottowebmaster.com/mcp). It takes about a minute. You don't need any account connected yet: the first prompt does that with you.
 
-<img src="assets/add-otto-claude.png" alt="Add Otto to Claude in 3 steps: copy https://otto.islaintel.com/api/mcp; in Claude open Customize, then Connectors, name it Otto and paste that address; connect, sign in, and say set up Otto. ChatGPT uses the same address." width="100%">
+<img src="assets/add-otto-claude.png" alt="Add Otto to Claude in 3 steps: open ottowebmaster.com/mcp and copy the connector address; in Claude open Customize, then Connectors, name it Otto and paste it; connect, sign in, and say set up Otto. ChatGPT uses the same address." width="100%">
 
 Connecting an account works the same way for every platform:
 
@@ -95,7 +96,7 @@ Then say these, in this order:
 
 ## The prompts
 
-Six prompts that work with nothing installed, in Claude or ChatGPT with Otto connected. Paste prompt 1 first; the full text of each is in [PROMPTS.md](PROMPTS.md).
+6 prompts that work with nothing installed, in Claude or ChatGPT with Otto connected. Paste prompt 1 first; the full text of each is in [PROMPTS.md](PROMPTS.md).
 
 <!-- prompts-table -->
 | # | Prompt | What you get |
