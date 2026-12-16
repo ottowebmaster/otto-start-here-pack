@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Otto Start Here pack: connect one account, see your last 7 days in 5 lines, make your first post" width="100%">
+  <img src="assets/banner.png" alt="Otto Start Here pack: your first answer in 5 minutes. Connect one account and see your last 7 days in 5 lines, against your own usual week" width="100%">
 </p>
 
 <h3 align="center">Connect Otto and see your last 7 days in 5 lines, in about 5 minutes.<br><sub>Free: the prompts and skills are MIT licensed, and connecting Otto costs nothing.<br>Built and tested on Claude. The prompts also work in ChatGPT with Otto connected.</sub></h3>
@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-3-0b0b0b" alt="3 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
+  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
 </p>
 
 ---
@@ -38,7 +38,7 @@ In the same reply, as soon as one account has numbers: your last 7 days in five 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snapshot-dark.webp">
-  <img src="assets/snapshot-light.webp" alt="Five-line Instagram snapshot for the demo shop: 1,940 views, 1.6x the usual week of 1,210; best post 920 views, 3.0x the usual post of 310; weakest post 170 views; 1,486 followers; one thing to do this week">
+  <img src="assets/snapshot-light.webp" alt="Five-line Instagram snapshot for the demo shop: 19,380 views, 1.6x the usual week of 12,110; best post 9,240 views, 3.0x the usual post of 3,080; weakest post 1,720 views; 14,860 followers; one thing to do this week">
 </picture>
 
 <sub>Demo data: Sam's bike repair shop is an invented business, and every handle and number in these screens is made up. Your own run shows your accounts.</sub>
