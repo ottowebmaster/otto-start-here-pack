@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-3-0b0b0b" alt="3 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
+  <img src="https://img.shields.io/badge/version-0.1.9-0b0b0b" alt="version 0.1.9">
 </p>
 
 ---
@@ -121,7 +121,7 @@ Then say these, in this order:
 <details>
 <summary><b>Do I need an Otto account?</b></summary>
 
-Yes. The prompts and skills read your accounts through Otto, so you need an Otto account added to Claude or ChatGPT. You don't need anything connected yet: prompt 1 (or *"set up Otto"*) checks what's there and gives you a link for each account that's missing.
+Yes. The prompts and skills read your accounts through Otto, so you need an Otto account added to Claude or ChatGPT. You don't need anything connected yet: prompt 1 (or *"set up Otto"*) checks what's there and gives you a link for each account that's missing. Connecting Otto and reading your accounts is free on every plan.
 </details>
 
 <details>
@@ -156,6 +156,24 @@ It lists them and asks which one first, once, then sticks to it for the rest of 
 Otto asks what you want it to make and points you to the pack that does it: Instagram, YouTube, a Facebook Page, your website, or your ads. To keep your voice, offer and best posts for next time, say *"set up my brand"*.
 </details>
 
+<details>
+<summary><b>Is the Start Here pack free?</b></summary>
+
+Yes. The prompts and skills are free and MIT licensed, and connecting Otto and reading your accounts is free on every plan. Posting, scheduling, comment auto-replies, the Otto app, and changing an ad, a budget or an audience through Otto are Otto Pro.
+</details>
+
+<details>
+<summary><b>What can Otto see once it's connected?</b></summary>
+
+Only the accounts you connected and picked when you signed in. This pack reads them; it doesn't post, reply, schedule or change ads. Connecting an account only happens through a link you open yourself.
+</details>
+
+<details>
+<summary><b>Does it work in ChatGPT, and do I need Claude Code?</b></summary>
+
+The prompts work in Claude or ChatGPT with Otto connected, with nothing to install. The skills are for Claude, and you don't need Claude Code: in claude.ai or the desktop app, download the skill zips from the latest release and upload each one in Settings, Capabilities, Skills. In Claude Code, the two install commands above add the whole pack.
+</details>
+
 ## License
 
-MIT. Made by [Otto Webmaster](https://ottowebmaster.com). Want more skills? See the full collection: [otto-content-skills](https://github.com/ottowebmaster/otto-content-skills).
+MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More packs and skills: every public Otto repo is at [github.com/ottowebmaster](https://github.com/ottowebmaster).
