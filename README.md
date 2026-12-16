@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-3-0b0b0b" alt="3 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.9-0b0b0b" alt="version 0.1.9">
+  <img src="https://img.shields.io/badge/version-0.1.10-0b0b0b" alt="version 0.1.10">
 </p>
 
 ---
@@ -166,6 +166,18 @@ Yes. The prompts and skills are free and MIT licensed, and connecting Otto and r
 <summary><b>What can Otto see once it's connected?</b></summary>
 
 Only the accounts you connected and picked when you signed in. This pack reads them; it doesn't post, reply, schedule or change ads. Connecting an account only happens through a link you open yourself.
+</details>
+
+<details>
+<summary><b>Is there a limit on Otto's free plan?</b></summary>
+
+Yes. Without a paid Otto plan, Otto answers up to 25 data reads per workspace in any 24 hours. Checking what's connected doesn't count, and one prompt can use several reads. When they're used up, Otto says so, and reads come back as the 24 hours pass. Paid Otto plans raise or remove the limit.
+</details>
+
+<details>
+<summary><b>Which Claude plan do I need?</b></summary>
+
+Any plan, including Free. Claude lets Free, Pro, Max, Team and Enterprise accounts upload skills and add a custom connector such as Otto. Skills need code execution switched on in Claude's settings. The Free plan allows one custom connector, and Otto can be that one. On Team and Enterprise, an owner adds the connector for the organization first.
 </details>
 
 <details>
